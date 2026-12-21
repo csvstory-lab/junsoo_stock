@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18 01:15",
+  "updated_at": "2026-12-21 01:22",
   "scan_year": 2025,
   "total_scanned": 2880,
-  "total_success": 2217,
+  "total_success": 2216,
   "fscore_pool_size": 100,
   "fscore_threshold": 7,
   "fscore_passed": 5,
